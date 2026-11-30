@@ -1,0 +1,242 @@
+{
+    "bolsa": {
+        "grupo": "tipo",
+        "palavras": [
+            "bolsa",
+            "bolsas",
+            "bolsista",
+            "bolsistas"
+        ]
+    },
+    "estagio": {
+        "grupo": "tipo",
+        "palavras": [
+            "estágio",
+            "estágios",
+            "estagiário",
+            "estagiários"
+        ]
+    },
+    "concurso-publico": {
+        "grupo": "tipo",
+        "palavras": [
+            "concurso público",
+            "professor efetivo",
+            "cargo efetivo",
+            "concurso de provas e títulos"
+        ]
+    },
+    "selecao": {
+        "grupo": "tipo",
+        "palavras": [
+            "seleção",
+            "seleciona",
+            "selecionam",
+            "processo seletivo"
+        ]
+    },
+    "chamada-publica": {
+        "grupo": "tipo",
+        "palavras": [
+            "chamada pública",
+            "chamadas públicas",
+            "edital cadastra propostas"
+        ]
+    },
+    "premiacao": {
+        "grupo": "tipo",
+        "palavras": [
+            "prêmio",
+            "prêmios",
+            "premiação"
+        ]
+    },
+    "auxilio": {
+        "grupo": "tipo",
+        "palavras": [
+            "auxílio",
+            "auxílios",
+            "isenção da taxa",
+            "isenção de taxa"
+        ]
+    },
+    "contratacao": {
+        "grupo": "tipo",
+        "palavras": [
+            "contratação",
+            "contratações"
+        ]
+    },
+    "intercambio": {
+        "grupo": "tipo",
+        "palavras": [
+            "intercâmbio",
+            "mobilidade acadêmica",
+            "ufc mundo"
+        ]
+    },
+    "transferencia": {
+        "grupo": "tipo",
+        "palavras": [
+            "transferência interna",
+            "transferência externa",
+            "transferência acadêmica"
+        ]
+    },
+    "ingresso": {
+        "grupo": "tipo",
+        "palavras": [
+            "ingresso",
+            "admissão de graduados",
+            "vagas em cursos de graduação"
+        ]
+    },
+    "extensao": {
+        "grupo": "area_academica",
+        "palavras": [
+            "extensão",
+            "prex"
+        ]
+    },
+    "pesquisa": {
+        "grupo": "area_academica",
+        "palavras": [
+            "pesquisa",
+            "pibic",
+            "iniciação científica"
+        ]
+    },
+    "ensino": {
+        "grupo": "area_academica",
+        "palavras": [
+            "ensino",
+            "curso",
+            "cursos",
+            "idiomas",
+            "casas de cultura",
+            "casa de cultura"
+        ]
+    },
+    "monitoria": {
+        "grupo": "area_academica",
+        "palavras": [
+            "monitoria",
+            "monitorias"
+        ]
+    },
+    "inovacao": {
+        "grupo": "area_academica",
+        "palavras": [
+            "inovação",
+            "pibiti",
+            "startup",
+            "startups"
+        ]
+    },
+    "assistencia-estudantil": {
+        "grupo": "area_academica",
+        "palavras": [
+            "assistência estudantil",
+            "auxílio ingressante",
+            "auxílio concludente",
+            "cadastro socioeconômico",
+            "taxa do ru"
+        ]
+    },
+    "tecnologia": {
+        "grupo": "area_tematica",
+        "palavras": [
+            "tecnologia",
+            "tecnologias",
+            "robótica",
+            "computação"
+        ]
+    },
+    "inteligencia-artificial": {
+        "grupo": "area_tematica",
+        "palavras": [
+            "inteligência artificial",
+            "machine learning",
+            "aprendizado de máquina"
+        ]
+    },
+    "saude": {
+        "grupo": "area_tematica",
+        "palavras": [
+            "saúde",
+            "medicina",
+            "hospital"
+        ]
+    },
+    "acessibilidade": {
+        "grupo": "area_tematica",
+        "palavras": [
+            "acessibilidade",
+            "tecnologia assistiva",
+            "libras"
+        ]
+    },
+    "cultura": {
+        "grupo": "area_tematica",
+        "palavras": [
+            "artística",
+            "artísticas",
+            "artístico",
+            "artísticos",
+            "centro cultural",
+            "arte e cultura"
+        ]
+    },
+    "idiomas": {
+        "grupo": "area_tematica",
+        "palavras": [
+            "idiomas",
+            "línguas",
+            "libras",
+            "casa de cultura",
+            "casas de cultura"
+        ]
+    },
+    "graduacao": {
+        "grupo": "publico",
+        "palavras": [
+            "graduação",
+            "graduando",
+            "graduandos",
+            "transferência interna",
+            "transferência externa",
+            "admissão de graduados"
+        ]
+    },
+    "pos-graduacao": {
+        "grupo": "publico",
+        "palavras": [
+            "pós-graduação",
+            "mestrado",
+            "doutorado"
+        ]
+    },
+    "docentes": {
+        "grupo": "publico",
+        "palavras": [
+            "docente",
+            "docentes",
+            "professor",
+            "professores"
+        ]
+    },
+    "pesquisadores": {
+        "grupo": "publico",
+        "palavras": [
+            "pesquisador",
+            "pesquisadores"
+        ]
+    },
+    "pessoas-juridicas": {
+        "grupo": "publico",
+        "palavras": [
+            "pessoa jurídica",
+            "pessoas jurídicas"
+        ]
+    }
+}

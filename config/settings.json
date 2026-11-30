@@ -1,0 +1,18 @@
+{
+  "fontes_ativas": ["ufc", "prex", "prograd", "prppg", "prae", "ccv", "cnpq", "funcap"],
+  "intervalo_minutos": 60,
+  "limite_por_fonte": 35,
+  "intervalo_detalhes_horas": 24,
+  "pausa_requisicoes_segundos": 0.5,
+  "ler_pdf": true,
+  "filtros": {
+    "instituicoes": [],
+    "tags_qualquer": ["bolsa", "extensao", "pesquisa", "inovacao", "tecnologia", "estagio", "concurso-publico", "chamada-publica", "monitoria"],
+    "tags_todas": [],
+    "tags_excluir": [],
+    "situacoes": ["aberto", "futuro", "indeterminado"],
+    "ignorar_resultados": true
+  },
+  "notificar_atualizacoes": true,
+  "max_notificacoes_por_ciclo": 15
+}
